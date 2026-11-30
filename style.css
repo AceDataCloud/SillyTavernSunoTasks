@@ -1,0 +1,13 @@
+.ace-scene-backdrop {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    pointer-events: none;
+}
+
+.ace-media-drawer .ace-media-icon {
+    width: 24px;
+    height: 24px;
+    vertical-align: middle;
+    border-radius: 4px;
+}
